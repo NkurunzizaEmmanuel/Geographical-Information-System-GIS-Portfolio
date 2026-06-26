@@ -36,3 +36,5 @@ To map and visualize potential COVID-19 transmission risks by analyzing movement
 The final map visualized movement patterns and highlighted areas that could potentially contribute to community transmission, supporting evidence-based planning and monitoring efforts during the COVID-19 response period.
 
 **Skills demonstrated:** GIS Analysis | Spatial Thinking | Cartography | Public Health Mapping | Data Visualization
+
+Map of Rakai and Kyotera POI final Map 2 (1)_compressed.pdf
