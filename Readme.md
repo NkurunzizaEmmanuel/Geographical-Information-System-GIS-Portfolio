@@ -19,7 +19,7 @@ To map and visualize potential COVID-19 transmission risks by analyzing movement
 
 ## Tools Used
 
-* ArcGIS / QGIS
+* QGIS
 * Spatial Analysis
 * Cartographic Design
 * Geographic Data Visualization
